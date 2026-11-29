@@ -30,6 +30,7 @@ spring:
 server:
   address: 0.0.0.0
   port: 8082
+  forward-headers-strategy: framework
 
 jwt:
   # Local development fallback only; override with a unique random secret in every deployed environment.

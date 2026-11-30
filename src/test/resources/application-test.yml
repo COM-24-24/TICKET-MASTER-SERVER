@@ -20,3 +20,6 @@ paychangu:
   base-url: http://localhost
   callback-url: http://localhost/api/payments/callback
   return-url: http://localhost/api/payments/return
+
+app:
+  public-api-url: ${APP_PUBLIC_API_URL:http://localhost:8082}

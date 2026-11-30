@@ -57,6 +57,7 @@ logging:
     org.springframework.security: INFO
 
 app:
+  public-api-url: ${APP_PUBLIC_API_URL:https://ticket-master-server-production.up.railway.app}
   payment:
     app-redirect-uri: ${APP_PAYMENT_REDIRECT_URI:myapp://payment-result}
   registration:

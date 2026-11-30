@@ -1,4 +1,5 @@
 app:
+  public-api-url: ${APP_PUBLIC_API_URL:http://localhost:8082}
   registration:
     allow-privileged-roles: true
   demo-payment:
